@@ -1,6 +1,6 @@
 bot:
   automerge: true
-  inspection: update-grayskull
+  inspection: update
 conda_build:
   pkg_format: '2'
 conda_forge_output_validation: true
